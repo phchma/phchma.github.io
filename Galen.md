@@ -17,6 +17,11 @@ Life is a journey filled with experiences, including success, disappointment, ha
 | 2019 | Mr. Zhehan Liao （廖哲晗）    |
 
 ### Galen Invited Talk  (est. 2022)
+#### 2026年冬 / Winter of 2026
+> Fundamental Challenges in Low-Carbon Iron and Steelmaking
+
+given by **Dr. Takayuki Iwama** from Tohoku University
+
 #### 2026年秋 / Fall of 2026
 > Pathways, Initiatives and Challenges to CO₂-free Steelmaking
 
