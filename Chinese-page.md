@@ -8,7 +8,7 @@ Email：jxu at cqu.edu.cn / xujian.metall at gmail.com (replace "at" with "@")
 
 [English Ver.](./index.html)
 
-### 研究兴趣 
+### 研究兴趣 {#research-interests} 
 
 #### 铁氧化物气固还原反应
 铁氧化物还原动力学与传递过程；FeₓO；缺陷与应变；金属铁形核与铁晶须生长
@@ -21,13 +21,13 @@ Email：jxu at cqu.edu.cn / xujian.metall at gmail.com (replace "at" with "@")
 
 学术论文：[Google Scholar](https://scholar.google.com/citations?user=A1FG06EAAAAJ&hl=ZH_CN) · [ORCID](https://orcid.org/0000-0002-7565-9665)
 
-### 教育经历
+### 教育经历 {#education}
 
 - [北京科技大学](https://www.ustb.edu.cn/)冶金与生态工程学院
   - 钢铁冶金专业工学博士 (导师：吴胜利 教授)，2007-2012
   - 冶金工程专业工学学士，2003-2007
 
-### 工作经历
+### 工作经历 {#academic-experience}
 
 - [重庆大学](https://www.cqu.edu.cn/)材料科学与工程学院
   - 教授，2019至今
@@ -36,7 +36,7 @@ Email：jxu at cqu.edu.cn / xujian.metall at gmail.com (replace "at" with "@")
 - [维也纳技术大学](http://www.tuwien.ac.at/)应用物理系
   - 访问学者 (合作导师：Ulrike Diebold 与 Gareth S. Parkinson 教授)，2018-2019
 
-### 主要奖励 
+### 主要奖励 {#selected-honors} 
 
 *   2026  冶金科学技术奖一等奖（排名第5）
 *   2021  重庆市高校教师教学创新大赛正高组二等奖 
@@ -44,14 +44,14 @@ Email：jxu at cqu.edu.cn / xujian.metall at gmail.com (replace "at" with "@")
 *   2020  冶金科学技术奖二等奖（排名第4）
 *   2020  重庆英才：青年拔尖人才计划
 
-### 学术服务
+### 学术服务 {#academic-service}
 
 - 中国化工学会过程模拟及仿真专业委员会委员，2022.12至今
 - [《钢铁钒钛》](http://www.gtft.cn/news/introduction.htm)期刊主题编辑，2023.7至今
 - 国家自然科学基金及地方科研基金项目评审专家
 - 冶金、材料、化工与能源领域学术期刊审稿人
 
-### 毕业学生
+### 毕业学生 {#alumni}
 
 | 张海庆 |硕士 (2023-2026) | 留组攻读博士学位 (重庆) |
 | 张福川 |硕士 (2023-2026) | 京东方 (重庆) |
@@ -72,6 +72,6 @@ Email：jxu at cqu.edu.cn / xujian.metall at gmail.com (replace "at" with "@")
 | 王冬东 |硕士 (2014-2017) | 宝钢国际 (上海) | 
 | 胡招文 |硕士 (2013-2016) | 华友钴业 (衢州) |
 
-### 科研之外
+### 科研之外 {#beyond-research}
 
 [Galen Funds](./Galen.html)
