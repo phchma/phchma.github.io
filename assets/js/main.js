@@ -106,7 +106,8 @@ $(function() {
       href: languageURL.href,
       text: isChinese ? 'English Ver.' : '中文版'
     }).appendTo($nav);
-
+    
+    $languageLinks.parent('p').hide();
     $languageLinks = $languageLinks.add($sideLanguage);
   }
 
