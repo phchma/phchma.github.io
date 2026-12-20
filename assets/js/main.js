@@ -13,9 +13,15 @@ var sectionHeight = function() {
 $(window).resize(sectionHeight);
 
 $(function() {
-  $("section h1, section h2, section h3").each(function(){
-    $("nav ul").append("<li class='tag-" + this.nodeName.toLowerCase() + "'><a href='#" + $(this).text().toLowerCase().replace(/ /g, '-').replace(/[^\w-]+/g,'') + "'>" + $(this).text() + "</a></li>");
-    $(this).attr("id",$(this).text().toLowerCase().replace(/ /g, '-').replace(/[^\w-]+/g,''));
+  $("section h1, section h2, section h3").each(function(index){
+    var id = this.id || "section-" + (index + 1);
+    $(this).attr("id", id);
+
+    $("nav ul").append(
+      $("<li>").addClass("tag-" + this.nodeName.toLowerCase())
+        .append($("<a>").attr("href", "#" + id).text($(this).text()))
+    );
+
     $("nav ul li:first-child a").parent().addClass("active");
   });
 
