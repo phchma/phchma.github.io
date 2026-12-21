@@ -1,3 +1,8 @@
+title: "Jian Xu | Chongqing University"
+lang: en-US
+locale: en_US
+description: "Jian Xu, Professor at Chongqing University. Research interests include gas-solid reactions, ironmaking, hydrogen reduction, granular flow and burden engineering."
+
 *Exploring Metallurgy through PHysics, CHemistry, and MAthematics*
 
 Professor, College of Materials Science and Engineering, Chongqing University
