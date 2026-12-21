@@ -37,65 +37,65 @@ scholarships:
 talks:
   - year: 2026
     events:
-      - season: "冬 / Winter"
+      - season: "Winter / 冬"
         title: "Fundamental Challenges in Low-Carbon Iron and Steelmaking"
         speaker: "Dr. Takayuki Iwama"
         institution: "Tohoku University"
 
-      - season: "秋 / Fall"
+      - season: "Fall / 秋"
         title: "Pathways, Initiatives and Challenges to CO₂-free Steelmaking"
         speaker: "Dr. Johannes Schenk"
         institution: "Montanuniversität Leoben"
 
-      - season: "春 / Spring"
+      - season: "Spring / 春"
         title: "Surface microstructure and structure–function relationships"
         speaker: "Dr. Zhichang Wang"
         institution: "Peking University"
 
   - year: 2025
     events:
-      - season: "秋 / Fall"
+      - season: "Fall / 秋"
         title: "Sustainable alloy production via hydrogen-based reduction of metal oxides"
         speaker: "Dr. Yan Ma"
         institution: "TU Delft"
 
-      - season: "春 / Spring"
+      - season: "Spring / 春"
         title: "Unraveling atomic-scale properties of oxide and mineral surfaces using noncontact AFM"
         speaker: "Dr. Jan Balajka"
         institution: "TU Wien"
 
   - year: 2024
     events:
-      - season: "秋 / Fall"
+      - season: "Fall / 秋"
         title: "Hydrogen ironmaking – lessons from the past and challenges for the future"
         speaker: "Dr. Tom Honeyands"
         institution: "University of Newcastle"
 
-      - season: "春 / Spring"
+      - season: "Spring / 春"
         title: "Beyond the textbook: Practical lessons from my career journey"
         speaker: "Dr. Wei Yan"
         institution: "Google"
 
   - year: 2023
     events:
-      - season: "秋 / Fall"
+      - season: "Fall / 秋"
         title: "Small molecules in catalytic energy conversion"
         speaker: "Dr. Hao Chen"
         institution: "Stanford University"
 
-      - season: "春 / Spring"
+      - season: "Spring / 春"
         title: "Towards a sustainable metallurgy by advanced recycling system"
         speaker: "Dr. Xin Lu"
         institution: "University of Science and Technology Beijing / Tohoku University"
 
   - year: 2022
     events:
-      - season: "秋 / Fall"
+      - season: "Fall / 秋"
         title: "Discrete element modelling of deformable granular materials"
         speaker: "Dr. Charley Wu"
         institution: "University of Surrey"
 
-      - season: "春 / Spring"
+      - season: "Spring / 春"
         title: "Development of blast furnace (BF) process model and its application to low-carbon BF ironmaking"
         speaker: "Dr. Shibo Kuang"
         institution: "Monash University"
