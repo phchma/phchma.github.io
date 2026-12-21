@@ -1,83 +1,106 @@
-### Galen Funds
+---
+layout: galen
+title: Galen Fund
+permalink: /Galen.html
+description: Helping others. Passing it on.
 
-人生就是一场经历，有成功，有失意，有开心，有伤感，有亲情，有友情，有憎恨，有悲悯... ...我们试图让大家发现，有一种体验非常美好，那就是帮助别人。我们也希望互助的精神可以一直传承，这就是设立Galen基金的初衷。
+# Add new scholarship years here.
+# Fields: special, sharing, resilience. Omit awards not granted or not yet established.
+scholarships:
+  - year: 2025
+    special: "Mr. Shuai Wang（汪帅）"
+    sharing: "Mr. Qinghui Wu（武庆慧）"
+    resilience: "Mr. Qinghui Wu（武庆慧）"
 
-Life is a journey filled with experiences, including success, disappointment, happiness, sadness, familial love, friendship, hatred, and compassion... We strive to make everyone realize that there is a beautiful experience in helping others. We also hope that the spirit of mutual assistance can be passed on forever, which is the original intention behind the establishment of the Galen Fund.
+  - year: 2024
+    special: "Mr. Qinghui Wu（武庆慧）"
+    sharing: "Ms. Ruijing Feng（冯锐靖）"
 
-[Return](./index.html)
+  - year: 2023
+    special: "Mr. Yufei Huang（黄宇飞）"
+    sharing: "Mr. Chengfeng Sun（孙成烽）"
 
-### Galen Special Scholarship Winner (est. 2019)
+  - year: 2022
+    special: "Mr. Yizhang Yang（杨宜璋）"
 
-| 2025 | Mr. Shuai Wang （汪帅）    |
-| 2024 | Mr. Qinghui Wu （武庆慧）    |
-| 2023 | Mr. Yufei Huang （黄宇飞）    |
-| 2022 | Mr. Yizhang Yang （杨宜璋）    |
-| 2021 | Mr. Junyi Deng （邓君一）    |
-| 2020 | Mr. Chengfeng Sun （孙成烽）    |
-| 2019 | Mr. Zhehan Liao （廖哲晗）    |
+  - year: 2021
+    special: "Mr. Junyi Deng（邓君一）"
 
-### Galen Invited Talk  (est. 2022)
-#### 2026年冬 / Winter of 2026
-> Fundamental Challenges in Low-Carbon Iron and Steelmaking
+  - year: 2020
+    special: "Mr. Chengfeng Sun（孙成烽）"
 
-given by **Dr. Takayuki Iwama** from Tohoku University
+  - year: 2019
+    special: "Mr. Zhehan Liao（廖哲晗）"
 
-#### 2026年秋 / Fall of 2026
-> Pathways, Initiatives and Challenges to CO₂-free Steelmaking
+# Add new talk years or talks here.
+# Within each year, list the most recent talk first.
+talks:
+  - year: 2026
+    events:
+      - season: "冬 / Winter"
+        title: "Fundamental Challenges in Low-Carbon Iron and Steelmaking"
+        speaker: "Dr. Takayuki Iwama"
+        institution: "Tohoku University"
 
-given by **Dr. Johannes Schenk** from Montanuniversität Leoben
+      - season: "秋 / Fall"
+        title: "Pathways, Initiatives and Challenges to CO₂-free Steelmaking"
+        speaker: "Dr. Johannes Schenk"
+        institution: "Montanuniversität Leoben"
 
-#### 2026年春 / Spring of 2026
-> Surface microstructure and structure–function relationships
+      - season: "春 / Spring"
+        title: "Surface microstructure and structure–function relationships"
+        speaker: "Dr. Zhichang Wang"
+        institution: "Peking University"
 
-given by **Dr. Zhichang Wang** from Peking University
+  - year: 2025
+    events:
+      - season: "秋 / Fall"
+        title: "Sustainable alloy production via hydrogen-based reduction of metal oxides"
+        speaker: "Dr. Yan Ma"
+        institution: "TU Delft"
 
-#### 2025年秋 / Fall of 2025
-> Sustainable alloy production via hydrogen-based reduction of metal oxides
+      - season: "春 / Spring"
+        title: "Unraveling atomic-scale properties of oxide and mineral surfaces using noncontact AFM"
+        speaker: "Dr. Jan Balajka"
+        institution: "TU Wien"
 
-given by **Dr. Yan Ma** from TU Delft
+  - year: 2024
+    events:
+      - season: "秋 / Fall"
+        title: "Hydrogen ironmaking – lessons from the past and challenges for the future"
+        speaker: "Dr. Tom Honeyands"
+        institution: "University of Newcastle"
 
-#### 2025年春 / Spring of 2025
-> Unraveling atomic-scale properties of oxide and mineral surfaces using noncontact AFM
+      - season: "春 / Spring"
+        title: "Beyond the textbook: Practical lessons from my career journey"
+        speaker: "Dr. Wei Yan"
+        institution: "Google"
 
-given by **Dr. Jan Balajka** from TU Wien
+  - year: 2023
+    events:
+      - season: "秋 / Fall"
+        title: "Small molecules in catalytic energy conversion"
+        speaker: "Dr. Hao Chen"
+        institution: "Stanford University"
 
-#### 2024年秋 / Fall of 2024
-> Hydrogen ironmaking – lessons from the past and challenges for the future
+      - season: "春 / Spring"
+        title: "Towards a sustainable metallurgy by advanced recycling system"
+        speaker: "Dr. Xin Lu"
+        institution: "University of Science and Technology Beijing / Tohoku University"
 
-given by **Dr. Tom Honeyands** from University of Newcastle
+  - year: 2022
+    events:
+      - season: "秋 / Fall"
+        title: "Discrete element modelling of deformable granular materials"
+        speaker: "Dr. Charley Wu"
+        institution: "University of Surrey"
 
-#### 2024年春 / Spring of 2024
-> Beyond the textbook: Practical lessons from my career journey
+      - season: "春 / Spring"
+        title: "Development of blast furnace (BF) process model and its application to low-carbon BF ironmaking"
+        speaker: "Dr. Shibo Kuang"
+        institution: "Monash University"
+---
 
-given by **Dr. Wei Yan** from Google
+<p lang="zh-CN">人生就是一场经历，有成功，有失意，有开心，有伤感，有亲情，有友情，有憎恨，有悲悯… …我们试图让大家发现，有一种体验非常美好，那就是帮助别人。我们也希望互助的精神可以一直传承，这就是设立Galen基金的初衷。</p>
 
-#### 2023年秋 / Fall of 2023
-> Small molecules in catalytic energy conversion
-
-given by **Dr. Hao Chen** from Stanford University
-
-#### 2023年春 / Spring of 2023
-> Towards a sustainable metallurgy by advanced recycling system
-
-given by **Dr. Xin Lu** from University of Science and Technology Beijing / Tohoku University
-
-#### 2022年秋 / Fall of 2022
-> Discrete element modelling of deformable granular materials
-
-given by **Dr. Charley Wu** from University of Surrey
-
-#### 2022年春 / Spring of 2022
-> Development of blast furnace (BF) process model and its application to low-carbon BF ironmaking
-
-given by **Dr. Shibo Kuang** from Monash University
-
-### Galen Sharing Scholarship Winner (est. 2023)
-
-| 2025 | Mr. Qinghui Wu （武庆慧）    |
-| 2024 | Ms. Ruijing Feng （冯锐靖）    |
-| 2023 | Mr. Chengfeng Sun （孙成烽）    |
-
-### Galen Resilience Scholarship Winner (est. 2025)
-
-| 2025 | Mr. Qinghui Wu （武庆慧）    |
+<p lang="en">Life is a journey filled with experiences, including success, disappointment, happiness, sadness, familial love, friendship, hatred, and compassion… We strive to make everyone realize that there is a beautiful experience in helping others. We also hope that the spirit of mutual assistance can be passed on forever, which is the original intention behind the establishment of the Galen Fund.</p>
