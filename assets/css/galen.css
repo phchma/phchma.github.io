@@ -1,0 +1,350 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f0e7;
+  --surface: #fbfaf5;
+  --ink: #34483a;
+  --body: #404940;
+  --muted: #64705f;
+  --soft: #75866f;
+  --line: #dddfd2;
+  --accent: #63805f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--body);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+.galen-page {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 25px 0 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.home-link,
+.section-links a {
+  color: var(--muted);
+}
+
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.galen-hero {
+  padding: 60px 0 44px;
+  text-align: center;
+}
+
+.galen-hero h1 {
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(44px, 8vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+}
+
+.tagline {
+  margin: 15px 0 0;
+  color: var(--accent);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(17px, 3.5vw, 22px);
+  font-style: italic;
+}
+
+.hero-rule {
+  display: block;
+  width: 46px;
+  height: 2px;
+  margin: 30px auto;
+  background: #9aaa90;
+}
+
+.mission {
+  max-width: 710px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.mission p {
+  margin: 0;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.mission p + p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.galen-section {
+  margin: 0 0 46px;
+}
+
+.galen-section h2 {
+  margin: 0 0 17px;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 5vw, 32px);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.established {
+  color: var(--muted);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.8em;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.year-card {
+  margin: 0 0 10px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+}
+
+.year-card[open] {
+  border-color: #c7cfc0;
+}
+
+.year-card summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 21px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  min-height: 54px;
+}
+
+.year-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.year-card summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  margin-right: 3px;
+  flex: 0 0 auto;
+  border-right: 1.8px solid var(--soft);
+  border-bottom: 1.8px solid var(--soft);
+  transform: rotate(45deg);
+}
+
+.year-card[open] summary::after {
+  transform: rotate(225deg);
+}
+
+.year-card summary:hover {
+  background: #f2f3e9;
+}
+
+.year-card summary:focus-visible {
+  outline-offset: -5px;
+}
+
+.year {
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.event-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.talk-card summary::after {
+  margin-left: 8px;
+}
+
+.award-list,
+.talk-list {
+  margin: 0 21px;
+  border-top: 1px solid var(--line);
+}
+
+.award-item,
+.talk-item {
+  padding: 19px 0;
+}
+
+.award-item + .award-item,
+.talk-item + .talk-item {
+  border-top: 1px solid var(--line);
+}
+
+.award-name {
+  color: #566b52;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.recipient {
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.season {
+  margin: 0 0 5px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.talk-item h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.speaker {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.galen-footer {
+  padding: 22px 0 42px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .galen-page {
+    padding: 0 17px;
+  }
+
+  .top-nav {
+    padding: 18px 0 15px;
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  .section-links {
+    gap: 14px;
+  }
+
+  .galen-hero {
+    padding: 44px 0 32px;
+  }
+
+  .hero-rule {
+    margin: 23px auto;
+  }
+
+  .mission p {
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .mission p + p {
+    font-size: 13px;
+    margin-top: 15px;
+  }
+
+  .galen-section {
+    margin-bottom: 35px;
+  }
+
+  .year-card summary {
+    padding: 13px 16px;
+  }
+
+  .award-list,
+  .talk-list {
+    margin: 0 16px;
+  }
+
+  .award-item,
+  .talk-item {
+    padding: 17px 0;
+  }
+
+  .recipient {
+    font-size: 17px;
+  }
+
+  .talk-item h3 {
+    font-size: 16px;
+  }
+}
+
+@media print {
+  body,
+  .year-card {
+    background: white;
+  }
+
+  .top-nav,
+  .galen-footer {
+    display: none;
+  }
+
+  .galen-page {
+    max-width: none;
+  }
+}
