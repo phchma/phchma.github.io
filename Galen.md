@@ -38,12 +38,12 @@ talks:
   - year: 2026
     events:
       - season: "Winter / 冬"
-        title: "Fundamental Challenges in Low-Carbon Iron and Steelmaking"
+        title: "Fundamental challenges in low-carbon iron and steelmaking"
         speaker: "Dr. Takayuki Iwama"
         institution: "Tohoku University"
 
       - season: "Fall / 秋"
-        title: "Pathways, Initiatives and Challenges to CO₂-free Steelmaking"
+        title: "Pathways, initiatives and challenges to CO₂-free steelmaking"
         speaker: "Dr. Johannes Schenk"
         institution: "Montanuniversität Leoben"
 
