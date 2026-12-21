@@ -75,4 +75,4 @@ Email：jxu at cqu.edu.cn / xujian.metall at gmail.com (replace "at" with "@")
 
 ### 科研之外 {#beyond-research}
 
-[Galen Funds](./Galen.html)
+[Galen Fund](./Galen.html)
