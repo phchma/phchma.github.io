@@ -1,3 +1,8 @@
+title: "徐健 | 重庆大学"
+lang: zh-CN
+locale: zh_CN
+description: "徐健，重庆大学材料科学与工程学院教授、博士生导师。研究方向包括铁氧化物气固还原反应、颗粒流动与反应器过程、炼铁炉料制备与性能。"
+
 *Exploring Metallurgy through PHysics, CHemistry, and MAthematics*
 
 重庆大学 材料科学与工程学院 教授 · 博士生导师
