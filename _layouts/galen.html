@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | escape }}">
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/galen.css' | relative_url }}{% if site.github.build_revision %}?v={{ site.github.build_revision }}{% endif %}">
+</head>
+<body>
+  <div class="galen-page">
+    <nav class="top-nav" aria-label="Navigation">
+      <a class="home-link" href="{{ '/index.html' | relative_url }}">
+        <span aria-hidden="true">←</span> Personal homepage
+      </a>
+      <div class="section-links">
+        <a href="#scholarships">Scholarships</a>
+        <a href="#talks">Talks</a>
+      </div>
+    </nav>
+
+    <header class="galen-hero">
+      <h1>{{ page.title | escape }}</h1>
+      <p class="tagline">Helping others. Passing it on.</p>
+      <span class="hero-rule" aria-hidden="true"></span>
+      <div class="mission">{{ content }}</div>
+    </header>
+
+    <main>
+      <section id="scholarships" class="galen-section" aria-labelledby="scholarships-heading">
+        <h2 id="scholarships-heading">Galen Scholarships</h2>
+
+        {% assign scholarship_years = page.scholarships | sort: 'year' | reverse %}
+        {% for group in scholarship_years %}
+        <details class="year-card scholarship-card"{% if forloop.first %} open{% endif %}>
+          <summary>
+            <span class="year">{{ group.year }}</span>
+          </summary>
+          <div class="award-list">
+            {% if group.special %}
+            <div class="award-item">
+              <div class="award-name">Galen Special Scholarship <span class="established">(est. 2019)</span></div>
+              <div class="recipient">{{ group.special | escape }}</div>
+            </div>
+            {% endif %}
+
+            {% if group.sharing %}
+            <div class="award-item">
+              <div class="award-name">Galen Sharing Scholarship <span class="established">(est. 2023)</span></div>
+              <div class="recipient">{{ group.sharing | escape }}</div>
+            </div>
+            {% endif %}
+
+            {% if group.resilience %}
+            <div class="award-item">
+              <div class="award-name">Galen Resilience Scholarship <span class="established">(est. 2025)</span></div>
+              <div class="recipient">{{ group.resilience | escape }}</div>
+            </div>
+            {% endif %}
+          </div>
+        </details>
+        {% endfor %}
+      </section>
+
+      <section id="talks" class="galen-section" aria-labelledby="talks-heading">
+        <h2 id="talks-heading">Galen Invited Talks <span class="established">(est. 2022)</span></h2>
+
+        {% assign talk_years = page.talks | sort: 'year' | reverse %}
+        {% for group in talk_years %}
+        <details class="year-card talk-card"{% if forloop.index <= 2 %} open{% endif %}>
+          <summary>
+            <span class="year">{{ group.year }}</span>
+            <span class="event-count">
+              {{ group.events.size }} {% if group.events.size == 1 %}talk{% else %}talks{% endif %}
+            </span>
+          </summary>
+          <div class="talk-list">
+            {% for event in group.events %}
+            <article class="talk-item">
+              <p class="season">{{ event.season | escape }}</p>
+              <h3>{{ event.title | escape }}</h3>
+              <p class="speaker">{{ event.speaker | escape }} <span aria-hidden="true">·</span> {{ event.institution | escape }}</p>
+            </article>
+            {% endfor %}
+          </div>
+        </details>
+        {% endfor %}
+      </section>
+    </main>
+
+    <footer class="galen-footer">
+      <a href="{{ '/index.html' | relative_url }}">← Return to personal homepage</a>
+    </footer>
+  </div>
+</body>
+</html>
