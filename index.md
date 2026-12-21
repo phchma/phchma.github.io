@@ -78,4 +78,4 @@ Publications: [Google Scholar](https://scholar.google.com/citations?user=A1FG06E
 
 ### Beyond Research
 
-[Galen Funds](./Galen.html)
+[Galen Fund](./Galen.html)
